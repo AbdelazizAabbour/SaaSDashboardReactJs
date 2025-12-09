@@ -36,4 +36,4 @@ Open http://localhost:5173 (Vite default) and login on `/login` (any credentials
 - Tailwind is not included to keep the scaffold minimal — you can add it later.
 - The project is ready to be expanded (add Redux Toolkit, role-based routes, charts, map, analytics modules).
 
-Enjoy — Aziz! 🚀
+From : AABBOUR Abdelaziz! 🚀
