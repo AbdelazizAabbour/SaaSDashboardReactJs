@@ -1,0 +1,23 @@
+{
+  "name": "saas-dashboard-react",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start:api": "json-server --watch mock/db.json --port 4000"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.16.0",
+    "recharts": "^2.6.2"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0",
+    "json-server": "^0.17.3"
+  }
+}
